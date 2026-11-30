@@ -2,7 +2,7 @@
 
 ## About
 
-We are a Grade 9 pair working together on our shared team profile in README.md.
+We are a Grade 9 pair working together on our shared team profile in README.md, and this repository belongs to our CS3 class in section Potassium under our instructor Sir Kyle Enerio for our branching and merge conflict lab.
 
 ## Members
 
