@@ -1,5 +1,16 @@
 # Team Name
 
+Achinjaw
+
+## Table of Contents
+
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+  
 ## About
 
 We are a Grade 9 pair working together on our shared team profile in README.md, and this repository belongs to our CS3 class in section Potassium under our instructor Sir Kyle Enerio for our branching and merge conflict lab.
