@@ -11,6 +11,12 @@ We are a Grade 9 pair working together on our shared team profile in README.md, 
 | Eriona Gwen D. Basio | Student A | [@egdbasio30-gha](https://github.com/egdbasio30-gha) |
 | Datu Zee Shan A. Aliman | Student B | [@zeeee333](https://github.com/zeeee333) |
 
+## Tools We Use
+
+- **GitHub** for branches, pull requests, and merge conflict resolution
+- **Visual Studio Code** for writing and editing files
+- **Canva** for creating clean visual layouts and summaries
+
 ## Meeting Schedule
 
 | Day | Time |
