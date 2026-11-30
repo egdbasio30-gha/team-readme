@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+This repository belongs to our CS3 class in section Potassium under our instructor Sir Kyle Enerio for our branching and merge conflict lab.
 
 ## Members
 
