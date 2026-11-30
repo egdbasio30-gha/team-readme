@@ -11,6 +11,13 @@ We are a Grade 9 pair working together on our shared team profile in README.md, 
 | Eriona Gwen D. Basio | Student A | [@egdbasio30-gha](https://github.com/egdbasio30-gha) |
 | Datu Zee Shan A. Aliman | Student B | [@zeeee333](https://github.com/zeeee333) |
 
+## Meeting Schedule
+
+| Day | Time |
+| --- | --- |
+| Wednesday | 4:00 PM - 5:00 PM |
+| Friday | 4:00 PM - 5:00 PM |
+
 ## Contact
 
 Ask us questions through the Issues tab.
