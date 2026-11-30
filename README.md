@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are a Grade 9 pair working together on our shared team profile in README.md.
 
 ## Members
 
