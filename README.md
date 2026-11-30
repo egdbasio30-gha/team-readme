@@ -17,6 +17,13 @@ We are a Grade 9 pair working together on our shared team profile in README.md, 
 - **Visual Studio Code** for writing and editing files
 - **Canva** for creating clean visual layouts and summaries
 
+## Meeting Schedule
+
+| Day | Time |
+| --- | --- |
+| Wednesday | 4:00 PM - 5:00 PM |
+| Friday | 4:00 PM - 5:00 PM |
+
 ## Contact
 
 Ask us questions through the Issues tab.
